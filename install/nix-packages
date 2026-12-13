@@ -21,7 +21,7 @@ nix profile add nixpkgs#fzf
 
 nix profile add nixpkgs#go
 
-nix profile add nixpkgs#clang
+nix profile add nixpkgs#clang_22
 
 nix profile add nixpkgs#nmap
 
