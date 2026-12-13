@@ -25,6 +25,8 @@ nix profile add nixpkgs#clang_22
 
 nix profile add nixpkgs#valgrind
 
+nix profile add nixpkgs#cppcheck
+
 nix profile add nixpkgs#nmap
 
 nix profile add nixpkgs#rustup
